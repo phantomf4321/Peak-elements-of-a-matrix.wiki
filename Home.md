@@ -1,20 +1,11 @@
-می‌دانیم ** سیکل گرفتن ** جایگاه ویژه‌ای در میان اهالی برره دارد.
+## Matrix structure
 
-نظام، شیرفرهاد و کیوون می‌خواهند مدرک سیکل خود را بگیرند در این راستا باید در امتحان تستی‌ای که کَیانوش برای آنها طراحی کرده شرکت کنند.
+   Suppose the matrix A is given to us as m.n matrix. As we said a peak element is an element that is larger than its four adjacent elements (up, right, left, and bottom). It is a little harder to find the peak elements at the edge of the matrix. Because not all adjacent elements can be analyzed for them. For example, the element in the house [0, 0] has no upper and left neighbors. As a result, the analyzing of peak elements for these elements requires the use of many conditional statements and reduces the performance of the algorithm. To prevent this subject, we fill the matrix round with infinite minus numbers.
+   In order to avoid wasting time and also not to use additional functions, we do this in both phases when forming a matrix in the constructor functions. In simple terms, each matrix has a shell of minimum integer (minus infinite) and the main matrix is located in its central core. To better understand this issue, consider the following example. In Figure 1.1 you can see the input matrix. To prepare this matrix. We draw an minus infinite integers shells around it.
+ 
+Figure 1.1
 
-از آنجایی که این ۳ نفر خواندن و نوشتن بلد نیستند (!) تصمیم می‌گیرند که بدون خواندن سوالات با الگوی تکرار شونده‌ی خاصی تست‌ها‌ را جواب بدهند. امتحانی که کَیانوش طراحی کرده دارای NN سوال ۳ گزینه‌ای است، همچنین در جدول زیر الگویی که هر فرد طبق آن به سوالات پاسخ می‌دهد نشان داده شده است:
 
-دوره تناوب	الگو	name	اسم
-۶	...... ,۲ ,۲ ,۱ ,۱ ,۳ ,۳ ,۲ ,۲ ,۱ ,۱ ,۳ ,۳	keyvoon	کیوون
-۳	...... ,۳ ,۲ ,۱ ,۳ ,۲ ,۱ ,۳ ,۲ ,۱ ,۳ ,۲ ,۱	nezam	نظام
-۴	...... ,۳ ,۲ ,۱ ,۲ ,۳ ,۲ ,۱ ,۲ ,۳ ,۲ ,۱ ,۲	shir farhad	شیرفرهاد
-حال ما به شما تعداد و کلید سوالات را می‌دهیم و شما باید بیشترین نمره‌ای که یک فرد از بین این ۳ نفر در امتحان کسب کرده و اسم افرادی را که بیشترین نمره را کسب کرده‌اند به دست آورید.
-
-ورودی
-در خط اول ورودی عدد NN آمده که تعداد سوالات را نشان ‌می‌دهد و در خط بعدی رشته‌ای متشکل از اعداد ۱ تا ۳، به طول NN می‌آید که کلید سوالات را مشخص می‌کند (عدد iiام رشته گزینه‌ی درست برای سوال iiام امتحان را مشخص می‌کند).
-1 \le N \le 1001≤N≤100
-
-خروجی
-در خط اول خروجی بالاترین نمره‌ای که در امتحان کسب شده را چاپ کنید.
-
-در خطوط بعدی اسم افرادی را چاپ کنید که بالاترین نمره‌ی امتحان را کسب کرده اند (به ترتیب حروف الفبا).
+In Figure 1.2, all the values in the blue part are minus infinite.
+ 
+Figure 1.2
